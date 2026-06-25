@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editkaro.in — Creative Video Portfolio</title>
+  <meta name="description" content="Portfolio website for Editkaro.in — social media marketing and video editing agency." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>Editkaro.in</strong>
+          <small>Video Editing • Social Media Marketing</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navMenu">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#results">Results</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Performance creative for modern brands</span>
+          <h1>We turn raw footage into <span class="gradient-text">scroll‑stopping stories</span>.</h1>
+          <p>
+            Editkaro.in helps creators, startups, and brands win attention with sharp edits,
+            strategy-backed content, and high-converting ad creatives.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">View Portfolio</a>
+            <a href="#contact" class="btn btn-secondary">Book a Call</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>120+</strong>
+              <span>Projects edited</span>
+            </div>
+            <div class="stat">
+              <strong>40M+</strong>
+              <span>Total views generated</span>
+            </div>
+            <div class="stat">
+              <strong>8</strong>
+              <span>Content categories</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="glass-card hero-card hero-card-main floating">
+            <div class="card-top">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="video-mock">
+              <div class="play-button">▶</div>
+              <div class="timeline"></div>
+            </div>
+            <div class="hero-card-copy">
+              <h3>Campaign Reel</h3>
+              <p>Hook-first edits designed for retention, watch time, and conversions.</p>
+            </div>
+          </div>
+
+          <div class="glass-card hero-mini-card floating delay-1">
+            <span>+214% CTR</span>
+            <small>eCommerce ad creative uplift</small>
+          </div>
+
+          <div class="glass-card hero-mini-card floating delay-2">
+            <span>Reels • Ads • Docs • Anime</span>
+            <small>Built for brands, creators, and campaigns</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trusted">
+      <div class="container trusted-row">
+        <p>Creative workflows for:</p>
+        <div class="trusted-tags">
+          <span>Creators</span>
+          <span>D2C Brands</span>
+          <span>Agencies</span>
+          <span>Gaming Channels</span>
+          <span>Sports Pages</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Featured Work</span>
+            <h2>Portfolio built for every content format</h2>
+          </div>
+          <p>
+            Filter the portfolio by niche and preview work styles across short-form,
+            long-form, ads, documentaries, gaming edits, anime edits, and more.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="short-form">Short-form</button>
+          <button class="filter-btn" data-filter="long-form">Long-form</button>
+          <button class="filter-btn" data-filter="gaming">Gaming</button>
+          <button class="filter-btn" data-filter="football">Football</button>
+          <button class="filter-btn" data-filter="ecommerce">eCommerce Ads</button>
+          <button class="filter-btn" data-filter="documentary">Documentary</button>
+          <button class="filter-btn" data-filter="color-grading">Color Grading</button>
+          <button class="filter-btn" data-filter="anime">Anime</button>
+          <button class="filter-btn" data-filter="ads">Ads</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- 1 -->
+          <article class="project-card reveal" data-category="short-form ads">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="UGC Product Reel">
+                ▶
+              </button>
+              <span class="project-badge">Short-form</span>
+            </div>
+            <div class="project-body">
+              <h3>UGC Product Reel</h3>
+              <p>Hook-driven 30-second edit for a skincare launch campaign.</p>
+              <div class="project-meta"><span>Retention-focused</span><span>Meta Ads</span></div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="project-card reveal" data-category="long-form documentary">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="Founder Story Documentary">
+                ▶
+              </button>
+              <span class="project-badge">Long-form</span>
+            </div>
+            <div class="project-body">
+              <h3>Founder Story Documentary</h3>
+              <p>Story-led long-form brand documentary with cinematic pacing.</p>
+              <div class="project-meta"><span>12 min</span><span>Brand Story</span></div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="project-card reveal" data-category="gaming">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="Gaming Montage">
+                ▶
+              </button>
+              <span class="project-badge">Gaming</span>
+            </div>
+            <div class="project-body">
+              <h3>Gaming Montage</h3>
+              <p>Fast-cut montage edit with SFX hits, motion graphics, and transitions.</p>
+              <div class="project-meta"><span>FPS Highlights</span><span>YouTube</span></div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="project-card reveal" data-category="football">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1518604666860-9ed391f76460?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="Football Hype Edit">
+                ▶
+              </button>
+              <span class="project-badge">Football</span>
+            </div>
+            <div class="project-body">
+              <h3>Football Hype Edit</h3>
+              <p>Emotional sports storytelling with match cuts, music sync, and color punch.</p>
+              <div class="project-meta"><span>Sports Page</span><span>Instagram</span></div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="project-card reveal" data-category="ecommerce ads">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="eCommerce Conversion Ad">
+                ▶
+              </button>
+              <span class="project-badge">eCommerce</span>
+            </div>
+            <div class="project-body">
+              <h3>eCommerce Conversion Ad</h3>
+              <p>Product demo ad designed around pain points, proof, and CTA moments.</p>
+              <div class="project-meta"><span>UGC + Motion</span><span>ROAS Focused</span></div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="project-card reveal" data-category="documentary color-grading">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="Travel Documentary Edit">
+                ▶
+              </button>
+              <span class="project-badge">Documentary</span>
+            </div>
+            <div class="project-body">
+              <h3>Travel Documentary Edit</h3>
+              <p>Immersive travel story with ambient sound design and narrative pacing.</p>
+              <div class="project-meta"><span>Voiceover</span><span>Cinematic</span></div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="project-card reveal" data-category="anime short-form">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="Anime Fan Edit">
+                ▶
+              </button>
+              <span class="project-badge">Anime</span>
+            </div>
+            <div class="project-body">
+              <h3>Anime Fan Edit</h3>
+              <p>Stylized anime edit with beat-sync transitions and dramatic typography.</p>
+              <div class="project-meta"><span>AMV Style</span><span>Shorts/Reels</span></div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="project-card reveal" data-category="color-grading">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="Color Grading Showcase">
+                ▶
+              </button>
+              <span class="project-badge">Color Grading</span>
+            </div>
+            <div class="project-body">
+              <h3>Color Grading Showcase</h3>
+              <p>Before/after grade reel highlighting skin tones, contrast, and mood.</p>
+              <div class="project-meta"><span>DaVinci Resolve</span><span>Look Dev</span></div>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="project-card reveal" data-category="ads short-form">
+            <div class="project-thumb" style="--bg:url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop');">
+              <button class="play-preview" data-video="https://www.youtube.com/embed/5O0YDHiosD0?autoplay=1" data-title="Performance Ad Creative">
+                ▶
+              </button>
+              <span class="project-badge">Ads</span>
+            </div>
+            <div class="project-body">
+              <h3>Performance Ad Creative</h3>
+              <p>Direct-response ad with punchy copy, product benefits, and clear CTA.</p>
+              <div class="project-meta"><span>Meta + YouTube</span><span>Paid Campaign</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">What we do</span>
+            <h2>Creative services built around growth</h2>
+          </div>
+          <p>From concept to final export, we help brands create content that looks premium and performs hard.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <h3>Short-form Editing</h3>
+            <p>Reels, Shorts, TikTok edits with strong hooks, subtitles, pacing, and platform-native storytelling.</p>
+          </article>
+          <article class="service-card reveal">
+            <h3>Long-form Content</h3>
+            <p>YouTube videos, podcasts, interviews, and documentary-style edits with narrative structure.</p>
+          </article>
+          <article class="service-card reveal">
+            <h3>Ad Creative</h3>
+            <p>High-converting UGC, product ads, and paid media creatives optimized for CTR and watch time.</p>
+          </article>
+          <article class="service-card reveal">
+            <h3>Color & Motion</h3>
+            <p>Color grading, motion graphics, captions, sound design, and finishing touches that lift production value.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="results section" id="results">
+      <div class="container">
+        <div class="results-card reveal">
+          <div>
+            <span class="eyebrow">Why clients work with us</span>
+            <h2>Creative that looks premium and performs on every platform.</h2>
+          </div>
+          <div class="results-grid">
+            <div class="result-box">
+              <strong>3–5x</strong>
+              <span>Higher average watch retention after edit optimization</span>
+            </div>
+            <div class="result-box">
+              <strong>48hr</strong>
+              <span>Fast-turnaround workflow for campaign content</span>
+            </div>
+            <div class="result-box">
+              <strong>Strategy</strong>
+              <span>Editing decisions backed by audience behavior and ad performance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Ready to build your next campaign?</span>
+          <h2>Let’s edit content that people actually remember.</h2>
+          <p>
+            Need short-form reels, brand documentaries, gaming montages, or high-converting ads?
+            Editkaro.in can help you plan, cut, polish, and ship creative faster.
+          </p>
+          <div class="contact-tags">
+            <span>Instagram Reels</span>
+            <span>YouTube</span>
+            <span>Meta Ads</span>
+            <span>Brand Films</span>
+          </div>
+        </div>
+
+        <form class="contact-card reveal" onsubmit="event.preventDefault(); alert('Thanks! This demo form is for portfolio presentation only.');">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Project Type
+            <select required>
+              <option value="">Select one</option>
+              <option>Short-form Editing</option>
+              <option>Long-form Editing</option>
+              <option>eCommerce Ad Creative</option>
+              <option>Documentary / Brand Film</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea rows="5" placeholder="Tell us about your project..."></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>Editkaro.in</strong>
+        <p>Social media marketing & video editing portfolio concept.</p>
+      </div>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Video Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-overlay" data-close></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Video preview">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+      <div class="lightbox-video">
+        <iframe id="lightboxFrame" src="" title="Video preview" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
